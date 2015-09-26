@@ -1,5 +1,5 @@
 # Target
-This is the superclass for all [standard](DocR1StdTargets.md) and user-defined [DocR1Targets](DocR1Targets.md). It's purpose is to provide a standardized framework for creating [PyErector](PyErector.md) routines.
+This is the superclass for all [standard](Documentation/Standard/Targets.md) and user-defined [Documentation/Targets](Documentation/Targets.md). It's purpose is to provide a standardized framework for creating [PyErector](PyErector.md) routines.
 ## Interface
 ### Methods
 #### run
@@ -16,4 +16,4 @@ If True, then `inst.been_called` will always be False.
 #### been\_called
 Returns True if any instance of the target has been called before and if `allow_reexec` is False.
 ### Inherited
-Methods and members from [Initer](DocR1Initer.md).
+Methods and members from [Initer](Documentation/Initer.md).

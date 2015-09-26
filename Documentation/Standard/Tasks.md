@@ -3,7 +3,7 @@
 Below, the following types are accepted for the relevant members:
 
 * files - sequence of strings or Iterator instances.
-* exclude - [Exclusions](DocR1Helper#Exclusions.md) instance or sequence of strings.
+* exclude - [Exclusions](Documentation/Helper.md#Exclusions) instance or sequence of strings.
 * dest - string
 * name - string
 * srcdir/dstdir - string
@@ -128,7 +128,7 @@ Members:
 
   * files - files to perform on.
   * dest - directory to write files in to.
-  * tokenmap - [VariableSet](DocR1Variables#VariableSet.md) of token/value pairs.
+  * tokenmap - [VariableSet](Documentation/Variables.md#VariableSet) of token/value pairs.
 ## Touch
 Create files if they do not exist.
 

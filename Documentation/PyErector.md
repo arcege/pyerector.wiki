@@ -1,6 +1,6 @@
 # Introduction
 
-The main driver routine.  Starts processing of the [targets](DocR1Targets.md) and [tasks](DocR1Tasks.md) defined in the script file.
+The main driver routine.  Starts processing of the [targets](Documentation/Targets.md) and [tasks](Documentation/Tasks.md) defined in the script file.
 
 ```
 PyErector()
