@@ -4,16 +4,16 @@ PyErector aims to be easy to implement and understand, but with any product, the
 
 ## Features
 
-* [Class based construction](Documentation/Subclassing.md).
-* [Target/Task system of declaration](Documentation/Declaration.md).
-* [Iterators to handle file selection](Documentation/FileSelection.md).
-* [Direct and indirect references of other objects](Documentation/References.md).
-* [As much or as little coding as desired](Documentation/Coding.md).
+* [Class based construction](Subclassing.md).
+* [Target/Task system of declaration](Declaration.md).
+* [Iterators to handle file selection](FileSelection.md).
+* [Direct and indirect references of other objects](References.md).
+* [As much or as little coding as desired](Coding.md).
 
 ## Description of classes
 
-* [Targets](Documentation/Targets.md)
-* [Tasks](Documentation/Tasks.md)
-* [Iterators](Documentation/Iterators.md)
-* [PyErector](Documentation/PyErector.md) main routine
-* [Helper](Documentation/Helper.md) routines
+* [Targets](Targets.md)
+* [Tasks](Tasks.md)
+* [Iterators](Iterators.md)
+* [PyErector](PyErector.md) main routine
+* [Helper](Helper.md) routines

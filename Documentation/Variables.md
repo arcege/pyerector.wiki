@@ -31,7 +31,7 @@ fv.value = 'test2.txt'
 ```
 
 ## VariableSet
-A set of Variables within the same scope; useful for the [Tokenize](Documentation/Standard/Tasks.md#Tokenize) task.
+A set of Variables within the same scope; useful for the [Tokenize](Standard/Tasks.md#Tokenize) task.
 ### Usage
 ```
 vset = VariableSet(Variable("A", 1), Variable("B", 2))

@@ -1,6 +1,6 @@
 * [0.5](ReleaseNotesR0d5.md)
 * [1.0](ReleaseNotes/1.0.md)
-* (1.1](ReleaseNotes/1.1.md)
+* [1.1](ReleaseNotes/1.1.md)
 * [1.1.1](ReleaseNotes/1.1.1.md)
 * [1.1.2](ReleaseNotes/1.1.2.md)
 * [1.1.3](ReleaseNotes/1.1.3.md)
