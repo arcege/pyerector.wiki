@@ -4,27 +4,30 @@
 
 ## Global values
 ### Verbose instances
-  * noop - Instance of the [Verbose](DocR1Helper#Verbose.md) class, on with the '`--dry-run`' or '`-N`' options.
-  * verbose - Instance of the [Verbose](DocR1Helper#Verbose.md) class, on with the '`--verbose`' or '`-v`' options.
-  * debug - Instance of the [Verbose](DocR1Helper#Verbose.md) class, on with the '`--DEBUG`' option or the `DEBUG` environment variable set to a non-empty string.
-  * warn - Instance of the [Verbose](DocR1Helper#Verbose.md) class, off with the '`--quiet`' or '`-q`' options.
-  * display - Instance of the [Verbose](DocR1Helper#Verbose.md) class. Always on.
+
+* noop - Instance of the [Verbose](DocR1Helper#Verbose.md) class, on with the '`--dry-run`' or '`-N`' options.
+* verbose - Instance of the [Verbose](DocR1Helper#Verbose.md) class, on with the '`--verbose`' or '`-v`' options.
+* debug - Instance of the [Verbose](DocR1Helper#Verbose.md) class, on with the '`--DEBUG`' option or the `DEBUG` environment variable set to a non-empty string.
+* warn - Instance of the [Verbose](DocR1Helper#Verbose.md) class, off with the '`--quiet`' or '`-q`' options.
+* display - Instance of the [Verbose](DocR1Helper#Verbose.md) class. Always on.
 ### noTimer
 Boolean set with the '`--notimer`' option.  Used internally by the Target class.
 
 ## Functions
 
-  * [PyErector](DocR1PyErector.md)(`*`args) - the main routine to start executing targets.  It will also process the command-line arguments.
-  * pymain(`*`args) - an alias for PyErector.
-  * get\_release() - return the current release information string.
-  * get\_version() - return the current source code version string.
-  * normpath(`*`args) - helper function to do `os.path.normpath(os.path.join(*args))`.
+* [PyErector](DocR1PyErector.md)(`*`args) - the main routine to start executing targets.  It will also process the command-line arguments.
+* pymain(`*`args) - an alias for PyErector.
+* get\_release() - return the current release information string.
+* get\_version() - return the current source code version string.
+* normpath(`*`args) - helper function to do `os.path.normpath(os.path.join(*args))`.
 
 ## Top-level classes
-Most of the changes will involve a combindation of
-  * modifying the standard Targets (changing dependencies, for example);
-  * Creating instantiations of standard tasks with parameters;
-  * Creating new subclasses of the Target and/or Task classes, overriding the `run()` method.
+Most of the changes will involve a combination of
+
+* modifying the standard Targets (changing dependencies, for example);
+* Creating instantiations of standard tasks with parameters;
+* Creating new subclasses of the Target and/or Task classes, overriding the `run()` method.
+
 ### Target
 Controls the operation.  Manages dependencies and tasks.
 ### Task
@@ -33,47 +36,51 @@ Performs most of the low-level functionality (mkdir, remove, etc.)
 Mechanism to create an iterable sequence of 'objects', usually filenames.
 ## Standard targets
 The [standard targets](DocR1StdTargets.md) can be subclassed or members modified directly to affect the operational flow.
-  * All
-  * Build
-  * Clean
-  * Compile
-  * Default
-  * Dist
-  * Help
-  * Init
-  * InitDirs
-  * Packaging
-  * Test
+
+* All
+* Build
+* Clean
+* Compile
+* Default
+* Dist
+* Help
+* Init
+* InitDirs
+* Packaging
+* Test
 
 ## Standard tasks
 The [DocR1StdTasks](DocR1StdTasks.md) standard tasks] can also be subclassed or instantiated within other tasks or targets.
-  * Chmod
-  * Copy
-  * CopyTree
-  * Egg
-  * HashGen
-  * Java
-  * Mkdir
-  * PyCompile
-  * Remove
-  * Shebang
-  * Spawn
-  * Tar
-  * Tokenize
-  * Unittest
-  * Untar
-  * Unzip
-  * Zip
+
+* Chmod
+* Copy
+* CopyTree
+* Egg
+* HashGen
+* Java
+* Mkdir
+* PyCompile
+* Remove
+* Shebang
+* Spawn
+* Tar
+* Tokenize
+* Unittest
+* Untar
+* Unzip
+* Zip
+
 ## Standard iterators
 The [standard iterators](DocR1StdIterators.md) allow tasks and targets to operate on multiple files, allowing for name and path changes.
-  * BasenameMapper
-  * DirList (deprecated)
-  * FileIterator
-  * FileList
-  * FileMapper
-  * MergeMapper
-  * StaticIterator
-  * Uptodate (legacy, but still useful at times)
+
+* BasenameMapper
+* DirList (deprecated)
+* FileIterator
+* FileList
+* FileMapper
+* MergeMapper
+* StaticIterator
+* Uptodate (legacy, but still useful at times)
 
 ## Additional functionality
 There are other classes that help the operation of the system and your own use of it.

@@ -3,10 +3,11 @@
 The primary purpose of the Targets is to organize what work (performed by [tasks](DocR1Tasks.md)) is to be done.
 
 Targets include four primary constructs for organization:
-  1. Dependencies - Other targets that would be called first.
-  1. Uptodates - determine if destination files are out of date.
-  1. [Tasks](DocR1Tasks.md) - units of work to be performed, zero or more.
-  1. [run](#run.md) method - home-grown routine, meant to be overridden.
+
+1. Dependencies - Other targets that would be called first.
+1. Uptodates - determine if destination files are out of date.
+1. [Tasks](DocR1Tasks.md) - units of work to be performed, zero or more.
+1. [run](#run.md) method - home-grown routine, meant to be overridden.
 
 A target calls the above constructs in that order.  If all the Uptodates return true, then the tasks and run() method will not be called.
 

@@ -2,4 +2,4 @@
 
 ## Issues
 
-  * Issue 33 (on Google Code)
+* Issue 33 (on Google Code)

@@ -9,11 +9,11 @@ Email: arcege@gmail.com
 
 # Duties
 
-  * Project management
-  * Design
-  * Development
-  * Testing
-  * Documentation
-  * Maintenance
-  * Software Configuration Management
-  * Release Management
+* Project management
+* Design
+* Development
+* Testing
+* Documentation
+* Maintenance
+* Software Configuration Management
+* Release Management

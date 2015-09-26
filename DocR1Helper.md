@@ -82,10 +82,12 @@ if verbose:
    print 'In verbose mode.'
 ```
 ### Global instances
-  * `display` - always emit
-  * `warn`    - always emit, unless --quiet
-  * `verbose` - emit if --verbose
-  * `debug`   - emit if the DEBUG environment variable is non-empty
+
+* `display` - always emit
+* `warn`    - always emit, unless --quiet
+* `verbose` - emit if --verbose
+* `debug`   - emit if the DEBUG environment variable is non-empty
+
 ### Members
 #### stream
 File object to write to; default is `sys.stdout`.
@@ -95,6 +97,7 @@ Line termination string; default is `os.linesep`.
 Boolean to determine if on or off.
 #### prefix
 String to prepend to the message.  Also uses the `PYERECTOR_PREFIX` environment variable.  Value is taken as a UTF-8 (Latin-1) encoded string.  Between the prefix and the message is a ': ' string.  The default is an empty string.
+
 ### Methods
 #### constructor
 Pass a boolean to initialize the state; default is False.
