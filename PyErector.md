@@ -5,6 +5,7 @@ PyErector is a pure [Python](http://www.python.org) build framework.  It was des
 ## Tools for Construction
 
 There are three basic types of objects:
+
 * [Target](DocR1Targets.md) subclasses
 * [Task](DocR1Tasks.md) subclasses
 * [Iterator](DocR1Iterators.md) classes
