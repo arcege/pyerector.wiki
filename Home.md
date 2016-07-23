@@ -1,42 +1,21 @@
-# Welcome
+# PyErector
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+PyErector is a pure [Python](http://www.python.org) build framework.  It was designed to be easy to extend and intuitive to understand the overall structure.
 
-## Wiki features
+## Tools for Construction
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+There are three basic types of objects:
 
-The wiki itself is actually a mercurial repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+* [Target](Documentation/Targets.md) subclasses
+* [Task](Documentation/Tasks.md) subclasses
+* [Iterator](Documentation/Iterators.md) classes
 
-Go ahead and try:
+With these, you should be able to automate your entire build system using class inheritance, references (direct and indirect) and a small amount of code.
 
-```
-$ hg clone https://Arcege@bitbucket.org/Arcege/pyerector/wiki
-```
+---
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+[Documentation](MainDocumentation.md)
 
-## Syntax highlighting
+[Release Notes](ReleaseNotes.md)
 
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://www.pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
+[About Us](AboutUs.md)
