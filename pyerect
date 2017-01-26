@@ -1,0 +1,29 @@
+#!/usr/bin/python
+
+from pyerector import *
+from pyerector.api import Task
+from pyerector.helper import *
+
+class MarkdownHtml(Task):
+    def markdowndir(self, dir):
+        print repr(dir)
+        for file in dir:
+            if file.isdir:
+                self.markdowndir(file)
+            else:
+                self.genhtml(file)
+    def run(self):
+        self.markdowndir(Path(V['basedir']))
+
+    def genhtml(self, filename):
+        if filename.ext != '.md':
+            return
+        htmlname = filename.delext().addext('.html')
+        mdfile = filename.open('rt')
+        htmlfile = htmlname.open('wt')
+        Subcommand(('markdown',), stdin=mdfile, stdout=htmlfile, wait=True)
+
+Clean.files = FileIterator(V['basedir'], patt='*.html', recurse=True, exclude=('*.md',))
+Compile.tasks = (MarkdownHtml,)
+
+PyErector()

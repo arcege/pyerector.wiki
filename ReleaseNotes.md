@@ -13,5 +13,5 @@
 * [1.2.4.1](ReleaseNotes/1.2.4.1.md)
 * [1.2.5](ReleaseNotes/1.2.5.md)
 * [1.2.5.1](ReleaseNotes/1.2.5.1.md)
+* [1.3.0](ReleaseNotes/1.3.0.md)
 
-(The 'd' stands for '.' (dot)).

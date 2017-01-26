@@ -17,3 +17,5 @@ PyErector aims to be easy to implement and understand, but with any product, the
 * [Iterators](Iterators.md)
 * [PyErector](PyErector.md) main routine
 * [Helper](Helper.md) routines
+* [Path](Path.md) class
+* [Arguments](Arguments.md) class
