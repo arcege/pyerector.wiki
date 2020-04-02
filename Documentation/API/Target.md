@@ -1,5 +1,5 @@
 # Target
-This is the superclass for all [standard](Standard/Targets) and user-defined [Targets](Targets.md). It's purpose is to provide a standardized framework for creating [PyErector](PyErector.md) routines.
+This is the superclass for all [standard](Standard/Targets) and user-defined [Targets](Targets). It's purpose is to provide a standardized framework for creating [PyErector](PyErector) routines.
 ## Interface
 ### Methods
 #### run

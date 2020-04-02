@@ -88,7 +88,7 @@ There are other classes that help the operation of the system and your own use o
 The [VCS](API/VCS) class determines which type of version control system is being used and serves up a common interface.  Supported version control systems are Git, Mercurial (hg) and Subversion (svn).
 
 ### Exclusions
-Used in conjunction with [Iterators](Iterators), the [Exclusions](Helper.md#Exclusions) class can filter out undesirable files based on standard file globs.  For example, to filter out **.class files.**
+Used in conjunction with [Iterators](Iterators), the [Exclusions](Helper#Exclusions) class can filter out undesirable files based on standard file globs.  For example, to filter out **.class files.**
 
 ### Variables
 Variables can be used anywhere just be using the [Variable](Variables#Variable) class.  Values set in one target or task can be accessed later in an unrelated one.

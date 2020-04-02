@@ -5,7 +5,7 @@ The primary purpose of the Tasks is to perform the work that needs to be done.  
 The [Task](API/Task) class is the superclass of all tasks and can be subclassed directly (see example below).
 
 ## Standard Tasks
-A number of [standard tasks](Standard/Tasks) have already been defined, such as [Copy](Standard/Tasks.md#Copy) and [Tar](DodR1Standard/Tasks.md#Tar).
+A number of [standard tasks](Standard/Tasks) have already been defined, such as [Copy](Standard/Tasks#Copy) and [Tar](DodR1Standard/Tasks#Tar).
 
 Using these standard tasks by subclassing or instantiating directly with [Target's tasks](API/Target#tasks) members.
 

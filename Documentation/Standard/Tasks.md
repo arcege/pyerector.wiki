@@ -43,7 +43,7 @@ Generate a Python "egg" (archive), similar to Zip, but with 'egg-info' data.
   * exclude - sequence or Exclusions instance of files to exclude.
 ## HashGen
 Generate file(s) containing md5 or sha1 hash string.  For example, generates
-foobar.txt.md5 and foobar.txt.sha1 for the contents of foobar.txt.
+foobar.txt5 and foobar.txt.sha1 for the contents of foobar.txt.
 
 Members
 

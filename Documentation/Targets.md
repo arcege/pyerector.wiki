@@ -7,13 +7,13 @@ Targets include four primary constructs for organization:
 1. Dependencies - Other targets that would be called first.
 1. Uptodates - determine if destination files are out of date.
 1. [Tasks](Tasks) - units of work to be performed, zero or more.
-1. [run](.md#run) method - home-grown routine, meant to be overridden.
+1. [run](#run) method - home-grown routine, meant to be overridden.
 
 A target calls the above constructs in that order.  If all the Uptodates return true, then the tasks and run() method will not be called.
 
 ## Standard Targets
 
-A number of [standard targets](Standard/Targets) have already been defined, such as [All](Standard/Targets.md#All) and [Build](Standard/Targets.md#Build).
+A number of [standard targets](Standard/Targets) have already been defined, such as [All](Standard/Targets#All) and [Build](Standard/Targets#Build).
 
 Using these standard targets by subclassing or directly instantiating with [dependencies](API/Target#dependencies) members.
 

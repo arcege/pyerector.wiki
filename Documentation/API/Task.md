@@ -1,6 +1,6 @@
 # Task
 
-This is the superclass for all [standard](Standard/Tasks) and user-defined [tasks](Tasks.md).  It's purpose is to provide the standardized framework for creating PyErector routines.
+This is the superclass for all [standard](Standard/Tasks) and user-defined [tasks](Tasks).  It's purpose is to provide the standardized framework for creating PyErector routines.
 
 ## Interface
 ### Inherited from Initer
