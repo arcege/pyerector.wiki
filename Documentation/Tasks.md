@@ -1,13 +1,13 @@
 # Tasks
 
-The primary purpose of the Tasks is to perform the work that needs to be done.  [Targets](Targets.md) provide the organisational framework, but the Tasks do the job.
+The primary purpose of the Tasks is to perform the work that needs to be done.  [Targets](Targets) provide the organisational framework, but the Tasks do the job.
 
-The [Task](API/Task.md) class is the superclass of all tasks and can be subclassed directly (see example below).
+The [Task](API/Task) class is the superclass of all tasks and can be subclassed directly (see example below).
 
 ## Standard Tasks
-A number of [standard tasks](Standard/Tasks.md) have already been defined, such as [Copy](Standard/Tasks.md#Copy) and [Tar](DodR1Standard/Tasks.md#Tar).
+A number of [standard tasks](Standard/Tasks) have already been defined, such as [Copy](Standard/Tasks.md#Copy) and [Tar](DodR1Standard/Tasks.md#Tar).
 
-Using these standard tasks by subclassing or instantiating directly with [Target's tasks](API/Target.md#tasks) members.
+Using these standard tasks by subclassing or instantiating directly with [Target's tasks](API/Target#tasks) members.
 
 ## Creating new tasks
 

@@ -1,10 +1,10 @@
 # Classes
 
-Most of the calling script will be composed of either modifying members of existing [standard Target](Standard/Targets.md) classes or subclassing the [Target](API/Target.md) class.
+Most of the calling script will be composed of either modifying members of existing [standard Target](Standard/Targets) classes or subclassing the [Target](API/Target.md) class.
 
-Targets call [Tasks](Tasks.md).  Tasks perform standard operations, like Remove, Mkdir, Copy, Tar.  Like targets, tasks can be subclassed from the [Task](API/Task.md) class.
+Targets call [Tasks](Tasks).  Tasks perform standard operations, like Remove, Mkdir, Copy, Tar.  Like targets, tasks can be subclassed from the [Task](API/Task.md) class.
 
-Lastly, there are [Iterators](Iterators.md), which allow tasks to operate on a sequence of files or objects.  For most functionality, there is little need to subclass iterators, but it's as easy as the other classes.
+Lastly, there are [Iterators](Iterators), which allow tasks to operate on a sequence of files or objects.  For most functionality, there is little need to subclass iterators, but it's as easy as the other classes.
 
 ## Subclassing
 ### What to override

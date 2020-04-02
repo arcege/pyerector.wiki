@@ -17,7 +17,7 @@ Add to or reset the default filenames.
 Normalize and join more than one pathname component.
 Same as os.path.join(os.path.join(`*`args)).
 
-The [Path](Path.md) class should now be used instead.
+The [Path](Path) class should now be used instead.
 
 ## Subcommand
 Handles some of the subprocess details.

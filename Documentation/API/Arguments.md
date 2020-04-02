@@ -1,6 +1,6 @@
 # Arguments
 
-Similar to argparse.ArgumentParser, this handles arguments to Python class instantiators and methods for built-in and user-default [tasks](Tasks.md).
+Similar to argparse.ArgumentParser, this handles arguments to Python class instantiators and methods for built-in and user-default [tasks](Tasks).
 
 Tasks instances and calls have the standard generalized parameters (\*args, \*\*kwargs).  Arguments found within them are mapped against the contents of the _Arguments_ handler, assigned to the class "arguments" member.  An ArgumentSet instance is assigned as to the instance "args" member.
 
@@ -12,8 +12,8 @@ Tasks instances and calls have the standard generalized parameters (\*args, \*\*
         Arguments.Keyword('pattern'),
         Arguments.Exclusions('exclude', usedefaults=False),
     )
-    args = handler.process(('README.md', Path('pyerect')), {})
-    list(args) == (Path('README.md'), Path('pyerector'))
+    args = handler.process(('README', Path('pyerect')), {})
+    list(args) == (Path('README'), Path('pyerector'))
     args.recurse == False
     args.pattern == None
     args.exclude == Exclusions(usedefaults=False)
@@ -30,7 +30,7 @@ There may only be a single Arguments.List instance within the handler.
 There are three argument types, with another base class for creating new argument types.
 * Arguments.List - handle positional arguments
 * Arguments.Keyword - handle keyword arguments
-* Arguments.Exclusions - similar to Keyword, but casting for an [Exclusions](../Helper.md)
+* Arguments.Exclusions - similar to Keyword, but casting for an [Exclusions](../Helper)
 
 ### Type definitions
 Each type instance must be given a unique name in the handler.

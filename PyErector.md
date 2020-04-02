@@ -6,16 +6,16 @@ PyErector is a pure [Python](http://www.python.org) build framework.  It was des
 
 There are three basic types of objects:
 
-* [Target](Documentation/Targets.md) subclasses
-* [Task](Documentation/Tasks.md) subclasses
-* [Iterator](Documentation/Iterators.md) classes
+* [Target](Documentation/Targets) subclasses
+* [Task](Documentation/Tasks) subclasses
+* [Iterator](Documentation/Iterators) classes
 
 With these, you should be able to automate your entire build system using class inheritance, references (direct and indirect) and a small amount of code.
 
 ---
 
-[Documentation](MainDocumentation.md)
+[Documentation](MainDocumentation)
 
-[Release Notes](ReleaseNotes.md)
+[Release Notes](ReleaseNotes)
 
-[About Us](AboutUs.md)
+[About Us](AboutUs)

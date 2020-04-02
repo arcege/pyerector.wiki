@@ -1,27 +1,27 @@
-* [Home](PyErector.md)
-* [Top level](Root.md)
-* [Features](Features.md)
-    * [Subclassing](Subclassing.md)
-    * [References](References.md)
-    * [Declaration](Declaration.md)
-    * [File Selection](FileSelection.md)
-    * [Coding](Coding.md)
-* [Classes](Classes.md)
-    * [Targets](Targets.md)
-        * [Target class](API/Target.md)
-        * [Standard Targets](Standard/Targets.md)
-    * [Tasks](Tasks.md)
-        * [Task class](API/Task.md)
-        * [Standard Tasks](Standard/Tasks.md)
-    * [Iterators](Iterators.md)
-        * [Standard Iterators](Standard/Iterators.md)
-* [Helper routines](Helper.md)
-    * [PyErector](PyErector.md) main routine
-    * [normjoin](Helper.md#normjoin) normalize & join
-    * [Verbose](Helper.md#Verbose) helpers
-    * [Variables](Variables.md)
-* [API](API.md)
-    * [pyerector](Modpyerector.md) module
-    * [pyerector.helper](Modhelper.md) module
-    * [pyerector.exception](Modexception.md) module
-* [Examples](Examples.md)
+* [Home](PyErector)
+* [Top level](Root)
+* [Features](Features)
+    * [Subclassing](Subclassing)
+    * [References](References)
+    * [Declaration](Declaration)
+    * [File Selection](FileSelection)
+    * [Coding](Coding)
+* [Classes](Classes)
+    * [Targets](Targets)
+        * [Target class](API/Target)
+        * [Standard Targets](Standard/Targets)
+    * [Tasks](Tasks)
+        * [Task class](API/Task)
+        * [Standard Tasks](Standard/Tasks)
+    * [Iterators](Iterators)
+        * [Standard Iterators](Standard/Iterators)
+* [Helper routines](Helper)
+    * [PyErector](PyErector) main routine
+    * [normjoin](Helper#normjoin) normalize & join
+    * [Verbose](Helper#Verbose) helpers
+    * [Variables](Variables)
+* [API](API)
+    * [pyerector](Modpyerector) module
+    * [pyerector.helper](Modhelper) module
+    * [pyerector.exception](Modexception) module
+* [Examples](Examples)

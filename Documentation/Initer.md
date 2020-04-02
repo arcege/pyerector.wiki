@@ -51,9 +51,9 @@ foo(dest='hi', count='five') => AssertionError
 ### `get_files`
 `inst.get_files(seq)`
 
-Return an [iterator](Iterators.md) will be returned based on the sequence passed, or the contents of the `files` member.
+Return an [iterator](Iterators) will be returned based on the sequence passed, or the contents of the `files` member.
 If the member `noglob` is True or the `noglob` keyword is passed to `__call__`, then the POSIX file pattern matching will no be performed.
 ### `join`
 `inst.join(*path)`
 
-Return a full pathname, relative to the current [basedir](Basedir.md).  This is equivalent to `os.path.normpath(os.path.join((Initer.config.basedir,) + path))`.
+Return a full pathname, relative to the current [basedir](Basedir).  This is equivalent to `os.path.normpath(os.path.join((Initer.config.basedir,) + path))`.
